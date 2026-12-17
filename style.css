@@ -1,0 +1,20 @@
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{height:100%;overflow:hidden}
+body{background:#0d1020;display:flex;align-items:center;justify-content:center;font:bold 15px "Courier New",monospace;color:#fff}
+#stage{position:relative;width:min(100vw,100vh*9/16);width:min(100vw,100dvh*9/16);aspect-ratio:9/16}
+canvas{width:100%;height:100%;display:block;touch-action:none;user-select:none;outline:none}
+button{font:inherit;color:inherit;cursor:pointer;background:#3b2d66;border:3px solid #ffd23f;border-radius:10px;padding:9px}
+button:hover,button:focus-visible{background:#59449a}
+button:disabled{opacity:.5}
+#gear{position:absolute;top:10px;right:10px;width:40px;height:40px;padding:0;font-size:22px}
+#overlay{position:absolute;inset:0;background:#080a18b0;display:flex;padding:16px;overflow:auto}
+#overlay[hidden]{display:none}
+#panel{margin:auto;width:100%;max-width:310px;background:#1b1838;border:4px solid #ffd23f;border-radius:16px;padding:16px;display:flex;flex-direction:column;gap:9px;text-align:center}
+h1{font-size:25px;color:#ffd23f}
+li{text-align:left;margin-left:18px;line-height:1.4}
+.demo{position:relative;height:90px;background:#63c5ee;overflow:hidden;border-radius:8px}
+.demo i{position:absolute;left:25%;top:35px;width:18px;height:18px;border-radius:50%;background:#ff5d73;animation:hop .8s ease-in-out infinite alternate}
+.demo b,.demo s{position:absolute;width:24px;height:28px;background:#3d9128;animation:slide 2.4s linear infinite}
+.demo s{bottom:0}.demo b{top:0}
+@keyframes hop{to{transform:translateY(-16px)}}
+@keyframes slide{from{left:100%}to{left:-24px}}
